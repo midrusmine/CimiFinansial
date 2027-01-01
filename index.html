@@ -43,8 +43,10 @@
     </form>
   </section>
   <section id="grafik">
-    <div class="sub" id="subGrafik"><button type="button" data-p="pBulan" class="aktif">Per bulan</button><button type="button" data-p="pKat">Per kategori</button><button type="button" data-p="pNW">Net Worth</button></div>
+    <div class="sub" id="subGrafik"><button type="button" data-p="pBulan" class="aktif">Per bulan</button><button type="button" data-p="pHari">Harian</button><button type="button" data-p="pKat">Per kategori</button><button type="button" data-p="pNW">Net Worth</button></div>
     <div id="pBulan"><h2>Pengeluaran per bulan</h2><div id="gBulan"></div></div>
+    <div id="pHari" hidden><h2>Pengeluaran harian</h2><p id="infoHari"></p><div id="gHari"></div>
+      <small>Ketuk titik untuk melihat nilainya. Geser untuk memperbesar, klik kanan untuk kembali.</small></div>
     <div id="pNW" hidden><h2>Net Worth</h2>
       <select id="modeNW" aria-label="Rentang waktu" onchange="grafik()"><option value="bulan">Per bulan</option><option value="tahun">Per tahun</option></select>
       <p id="infoNW"></p><div id="gNW"></div></div>
@@ -64,6 +66,7 @@
 </nav>
 <template id="tRingkas"><div id="isiRingkas"><h2>🎯 Anggaran periode ini</h2><div id="gAnggaran"></div><div id="rinciAnggaran"></div><h2>🌱 Tujuan tabungan</h2><div id="tujuan"></div><h2>🧾 Riwayat periode ini</h2><div id="riwayat"></div></div></template>
 <script src="script.js"></script>
+<script src="tambahan.js"></script>
 <script src="refresh.js"></script>
 </body>
 </html>
